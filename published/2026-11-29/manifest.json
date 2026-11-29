@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-29",
+  "stories": [
+    {
+      "headline": "Microsoft unveils 7 AI models",
+      "summary": "Microsoft announced seven new AI models for coding, image editing, voice, and more.",
+      "why_it_matters": "More model choice for builders; signals a bigger platform push.",
+      "source_url": "https://news.microsoft.com/source/?section=stories",
+      "announcement_date": "2026-11-24"
+    }
+  ],
+  "filenames": [
+    "01_cover.png",
+    "02_story.png",
+    "03_sources.png"
+  ],
+  "caption": "AI Briefboard | 2026-11-29\n\nToday's AI updates, verified against the original announcements. Swipe for the brief.\n\nOriginal sources:\n1. https://news.microsoft.com/source/?section=stories\n\n#AINews #ArtificialIntelligence #AITools"
+}
