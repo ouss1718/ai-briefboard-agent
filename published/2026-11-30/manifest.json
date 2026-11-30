@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-30",
+  "stories": [
+    {
+      "headline": "Google Research shares verifiable social reasoning",
+      "summary": "Google Research published work on verifiable social reasoning for LLM assistants, focused on better reasoning in open-ended social settings.",
+      "why_it_matters": "Important for safer assistants that handle nuanced human interactions.",
+      "source_url": "https://research.google/blog/2026/",
+      "announcement_date": "2026-11-25"
+    }
+  ],
+  "filenames": [
+    "01_cover.png",
+    "02_story.png",
+    "03_sources.png"
+  ],
+  "caption": "AI Briefboard | 2026-11-30\n\nToday's AI updates, verified against the original announcements. Swipe for the brief.\n\nOriginal sources:\n1. https://research.google/blog/2026/\n\n#AINews #ArtificialIntelligence #AITools"
+}
