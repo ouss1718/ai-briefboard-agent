@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-02",
+  "stories": [
+    {
+      "headline": "UK PM creates AI Cabinet Committee",
+      "summary": "The UK prime minister announced a new dedicated AI Cabinet Committee to coordinate government work on AI.",
+      "why_it_matters": "Signals a higher-level push to centralize UK AI policy decisions.",
+      "source_url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+      "announcement_date": "2026-11-30"
+    }
+  ],
+  "filenames": [
+    "01_cover.png",
+    "02_story.png",
+    "03_sources.png"
+  ],
+  "caption": "AI Briefboard | 2026-12-02\n\nToday's AI updates, verified against the original announcements. Swipe for the brief.\n\nOriginal sources:\n1. https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai\n\n#AINews #ArtificialIntelligence #AITools"
+}
