@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-04",
+  "stories": [
+    {
+      "headline": "Google launches MedGemma 2 for health AI",
+      "summary": "Google Research introduced MedGemma 2, a new open health model with medical tool-calling and grounding, in two sizes for servers and edge devices.",
+      "why_it_matters": "Open health models can speed clinical AI development.",
+      "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "announcement_date": "2026-12-03"
+    },
+    {
+      "headline": "Anthropic opens Claude Science for researchers",
+      "summary": "Anthropic announced Claude Science, an AI workbench meant to unify scientific workflows for labs and research teams.",
+      "why_it_matters": "It targets day-to-day research productivity, not just chat.",
+      "source_url": "https://www.anthropic.com/news/claude-science-ai-workbench?_bhlid=aac5b66768d4562105272fdad00ec8371bb77e2a",
+      "announcement_date": "2026-12-03"
+    },
+    {
+      "headline": "UK backs first Sovereign AI R&D contracts",
+      "summary": "Sovereign AI awarded its first two R&D procurement contracts to British startups Doubleword and Arondite to build government-focused AI tools.",
+      "why_it_matters": "Public procurement is becoming a direct AI market.",
+      "source_url": "https://www.sovereignai.gov.uk/post/sovereign-ai-awards-first-rd-procurement-contracts-to-two-british-ai-startups",
+      "announcement_date": "2026-12-01"
+    }
+  ],
+  "filenames": [
+    "01_cover.png",
+    "02_story.png",
+    "03_story.png",
+    "04_story.png",
+    "05_sources.png"
+  ],
+  "caption": "AI Briefboard | 2026-12-04\n\nToday's AI updates, verified against the original announcements. Swipe for the brief.\n\nOriginal sources:\n1. https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/\n2. https://www.anthropic.com/news/claude-science-ai-workbench?_bhlid=aac5b66768d4562105272fdad00ec8371bb77e2a\n3. https://www.sovereignai.gov.uk/post/sovereign-ai-awards-first-rd-procurement-contracts-to-two-british-ai-startups\n\n#AINews #ArtificialIntelligence #AITools"
+}
