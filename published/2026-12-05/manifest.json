@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-05",
+  "stories": [
+    {
+      "headline": "CellGemma targets cancer-cell responses",
+      "summary": "Google DeepMind introduced CellGemma, an open model for predicting how human cells respond to treatments; lab tests showed it helped find CAR T sensitizers.",
+      "why_it_matters": "Could speed drug discovery and cancer research.",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/?amp%3Butm_campaign=&amp%3Butm_content=&amp%3Butm_medium=social",
+      "announcement_date": "2026-12-01"
+    },
+    {
+      "headline": "MedGemma 2 expands health AI tooling",
+      "summary": "Google released MedGemma 2, its most advanced open healthcare model, aimed at clinician-assisted workflows like chart review and guideline-grounded answers.",
+      "why_it_matters": "Brings open medical AI closer to real clinical use.",
+      "source_url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "announcement_date": "2026-12-03"
+    }
+  ],
+  "filenames": [
+    "01_cover.png",
+    "02_story.png",
+    "03_story.png",
+    "04_sources.png"
+  ],
+  "caption": "AI Briefboard | 2026-12-05\n\nToday's AI updates, verified against the original announcements. Swipe for the brief.\n\nOriginal sources:\n1. https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/?amp%3Butm_campaign=&amp%3Butm_content=&amp%3Butm_medium=social\n2. https://blog.google/innovation-and-ai/technology/health/medgemma-2/\n\n#AINews #ArtificialIntelligence #AITools"
+}
