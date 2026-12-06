@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-06",
+  "stories": [
+    {
+      "headline": "Gemini 4 Live and Live Translate debut",
+      "summary": "Google introduced Gemini 4 Live and Live Translate for faster voice conversations, live translation in 70+ languages, and new eyewear support.",
+      "why_it_matters": "Voice AI and real-time translation are now more useful in everyday products.",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "announcement_date": "2026-12-02"
+    },
+    {
+      "headline": "OpenAI expands Salesforce workflows",
+      "summary": "OpenAI and Salesforce expanded their partnership so teams can use Salesforce workflows in ChatGPT and dots, with more products powered by OpenAI models.",
+      "why_it_matters": "Brings AI assistants closer to daily sales and marketing work.",
+      "source_url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+      "announcement_date": "2026-12-02"
+    },
+    {
+      "headline": "Anthropic, OpenAI warn on cryptography",
+      "summary": "Anthropic and OpenAI issued a joint statement on recent cryptography advances, urging a quick shift to post-quantum standards.",
+      "why_it_matters": "A rare joint warning from frontier labs on AI-linked security risk.",
+      "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "announcement_date": "2026-12-05"
+    }
+  ],
+  "filenames": [
+    "01_cover.png",
+    "02_story.png",
+    "03_story.png",
+    "04_story.png",
+    "05_sources.png"
+  ],
+  "caption": "AI Briefboard | 2026-12-06\n\nToday's AI updates, verified against the original announcements. Swipe for the brief.\n\nOriginal sources:\n1. https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\n2. https://openai.com/index/expanding-our-salesforce-partnership/\n3. https://www.anthropic.com/news/joint-statement-cryptography\n\n#AINews #ArtificialIntelligence #AITools"
+}
