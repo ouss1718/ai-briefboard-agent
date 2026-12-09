@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-09",
+  "stories": [
+    {
+      "headline": "Microsoft ships MAI Transcribe 2.5",
+      "summary": "Microsoft introduced MAI Transcribe 2.5, a new speech-to-text model designed to turn audio into text quickly.",
+      "why_it_matters": "Shows Microsoft pushing into practical, low-latency AI infrastructure.",
+      "source_url": "https://news.microsoft.com/source/view-all/?msockid=31b9ad4c2b496ec72ca1bba32ada6f9c",
+      "announcement_date": "2026-12-04"
+    },
+    {
+      "headline": "NSF names first X-Labs teams",
+      "summary": "NSF announced the inaugural X-Labs selections, backing milestone-based teams working on scientific instrumentation and platform tech.",
+      "why_it_matters": "Signals a new federal funding model for high-risk research.",
+      "source_url": "https://www.nsf.gov/news/nsf-announces-inaugural-x-labs-selections-focused-advancing",
+      "announcement_date": "2026-12-07"
+    }
+  ],
+  "filenames": [
+    "01_cover.png",
+    "02_story.png",
+    "03_story.png",
+    "04_sources.png"
+  ],
+  "caption": "AI Briefboard | 2026-12-09\n\nToday's AI updates, verified against the original announcements. Swipe for the brief.\n\nOriginal sources:\n1. https://news.microsoft.com/source/view-all/?msockid=31b9ad4c2b496ec72ca1bba32ada6f9c\n2. https://www.nsf.gov/news/nsf-announces-inaugural-x-labs-selections-focused-advancing\n\n#AINews #ArtificialIntelligence #AITools"
+}
