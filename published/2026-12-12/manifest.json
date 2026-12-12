@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-12",
+  "stories": [
+    {
+      "headline": "NIST updates superintelligence risk framework",
+      "summary": "NIST released a draft update to its risk framework for advanced AI and asked for public comment.",
+      "why_it_matters": "Signals tighter U.S. AI governance, especially for frontier models and agents.",
+      "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+      "announcement_date": "2026-12-09"
+    },
+    {
+      "headline": "Tacit Labs raises Series A",
+      "summary": "Tacit Labs announced a new funding round to scale its AI-driven drug-discovery infrastructure.",
+      "why_it_matters": "Another sign that AI biotech remains a hot funding area.",
+      "source_url": "https://www.tacitlabs.co/blog/announcing-tacit-labs-series-a",
+      "announcement_date": "2026-12-10"
+    }
+  ],
+  "filenames": [
+    "01_cover.png",
+    "02_story.png",
+    "03_story.png",
+    "04_sources.png"
+  ],
+  "caption": "AI Briefboard | 2026-12-12\n\nToday's AI updates, verified against the original announcements. Swipe for the brief.\n\nOriginal sources:\n1. https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks\n2. https://www.tacitlabs.co/blog/announcing-tacit-labs-series-a\n\n#AINews #ArtificialIntelligence #AITools"
+}
