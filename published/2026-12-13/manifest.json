@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-13",
+  "stories": [
+    {
+      "headline": "Latent Labs launches Latent-X3 antibody model",
+      "summary": "Latent Labs unveiled Latent-X3, a zero-shot antibody design model aimed at membrane targets, selectivity, and bispecific molecules.",
+      "why_it_matters": "Could speed drug design and cut dead-end experiments.",
+      "source_url": "https://www.latentlabs.com/press-category/latent-labs/",
+      "announcement_date": "2026-12-10"
+    },
+    {
+      "headline": "UK proposes tighter AI chatbot rules",
+      "summary": "The UK opened a consultation on bringing more AI chatbots under online safety rules, targeting illegal content and harmful misuse.",
+      "why_it_matters": "A real-time signal that AI regulation is tightening again.",
+      "source_url": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties",
+      "announcement_date": "2026-12-08"
+    },
+    {
+      "headline": "Google Research pilots flood AI with WMO",
+      "summary": "Google Research announced a flood-forecasting pilot with the WMO, combining global models with local river data.",
+      "why_it_matters": "Shows AI moving deeper into climate and disaster forecasting.",
+      "source_url": "https://research.google/blog/2026/12/",
+      "announcement_date": "2026-12-08"
+    }
+  ],
+  "filenames": [
+    "01_cover.png",
+    "02_story.png",
+    "03_story.png",
+    "04_story.png",
+    "05_sources.png"
+  ],
+  "caption": "AI Briefboard | 2026-12-13\n\nToday's AI updates, verified against the original announcements. Swipe for the brief.\n\nOriginal sources:\n1. https://www.latentlabs.com/press-category/latent-labs/\n2. https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties\n3. https://research.google/blog/2026/12/\n\n#AINews #ArtificialIntelligence #AITools"
+}
