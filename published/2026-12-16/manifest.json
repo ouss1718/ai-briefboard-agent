@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-16",
+  "stories": [
+    {
+      "headline": "OpenAI ships GPT-6.3 Astra to API",
+      "summary": "OpenAI added GPT-6.3 Astra to its API for coding, analysis, and research, plus new healthcare model configs with web search and medical citations.",
+      "why_it_matters": "A fresh frontier model release with practical enterprise and health use cases.",
+      "source_url": "https://help-lb.openai.com/en/articles/9624314-model-release-notes",
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "headline": "Google launches Lyria 4 for music creation",
+      "summary": "Google introduced Lyria 4 in Flow Music, adding audio references, stem editing, hummed-melody conversion, and lyric translation.",
+      "why_it_matters": "It widens AI music tools for creators with finer control over composition.",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "announcement_date": "2026-12-15"
+    },
+    {
+      "headline": "Google Research posts 2026 breakthrough recap",
+      "summary": "Google Research published a year-end roundup of 2026 work across models, science, and products, highlighting research-to-impact wins.",
+      "why_it_matters": "Useful signal on what Google sees as its biggest AI progress this year.",
+      "source_url": "https://www.research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+      "announcement_date": "2026-12-15"
+    }
+  ],
+  "filenames": [
+    "01_cover.png",
+    "02_story.png",
+    "03_story.png",
+    "04_story.png",
+    "05_sources.png"
+  ],
+  "caption": "AI Briefboard | 2026-12-16\n\nToday's AI updates, verified against the original announcements. Swipe for the brief.\n\nOriginal sources:\n1. https://help-lb.openai.com/en/articles/9624314-model-release-notes\n2. https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/\n3. https://www.research.google/blog/asking-bold-questions-accelerating-breakthroughs/\n\n#AINews #ArtificialIntelligence #AITools"
+}
