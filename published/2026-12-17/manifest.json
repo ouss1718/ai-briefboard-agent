@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-17",
+  "stories": [
+    {
+      "headline": "OpenAI rolls out Skydive for Mac",
+      "summary": "OpenAI launched Skydive, a desktop interface that turns natural language into real-time actions on your computer.",
+      "why_it_matters": "It pushes AI agents closer to everyday desktop work.",
+      "source_url": "https://openai.com/index/meet-skydive/?type=AI",
+      "announcement_date": "2026-12-14"
+    },
+    {
+      "headline": "Caltech unveils AI-enabled discovery push",
+      "summary": "Caltech announced a new initiative and grant programs to accelerate AI-enabled discovery across science and engineering.",
+      "why_it_matters": "More money and structure for AI-driven basic research.",
+      "source_url": "https://www.caltech.edu/about/news/caltech-charts-new-frontiers-in-ai-enabled-discovery",
+      "announcement_date": "2026-12-16"
+    },
+    {
+      "headline": "Schmidt Sciences backs AI and jobs research",
+      "summary": "Schmidt Sciences said it awarded up to $3.4 million to 18 teams studying how AI is changing jobs and work.",
+      "why_it_matters": "Funds fresh evidence on AI’s labor-market impact.",
+      "source_url": "https://www.schmidtsciences.org/ai-at-work-2026/",
+      "announcement_date": "2026-12-15"
+    }
+  ],
+  "filenames": [
+    "01_cover.png",
+    "02_story.png",
+    "03_story.png",
+    "04_story.png",
+    "05_sources.png"
+  ],
+  "caption": "AI Briefboard | 2026-12-17\n\nToday's AI updates, verified against the original announcements. Swipe for the brief.\n\nOriginal sources:\n1. https://openai.com/index/meet-skydive/?type=AI\n2. https://www.caltech.edu/about/news/caltech-charts-new-frontiers-in-ai-enabled-discovery\n3. https://www.schmidtsciences.org/ai-at-work-2026/\n\n#AINews #ArtificialIntelligence #AITools"
+}
