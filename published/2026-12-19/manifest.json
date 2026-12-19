@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-19",
+  "stories": [
+    {
+      "headline": "OpenAI outlines human control policy",
+      "summary": "OpenAI published a policy statement on keeping AI research under human direction instead of pursuing recursive self-improvement.",
+      "why_it_matters": "Signals a major lab's current stance on superintelligence governance.",
+      "source_url": "https://openai.com/news/company-announcements/?display=list",
+      "announcement_date": "2026-12-14"
+    }
+  ],
+  "filenames": [
+    "01_cover.png",
+    "02_story.png",
+    "03_sources.png"
+  ],
+  "caption": "AI Briefboard | 2026-12-19\n\nToday's AI updates, verified against the original announcements. Swipe for the brief.\n\nOriginal sources:\n1. https://openai.com/news/company-announcements/?display=list\n\n#AINews #ArtificialIntelligence #AITools"
+}
