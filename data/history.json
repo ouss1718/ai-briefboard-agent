@@ -125,7 +125,8 @@
     "https://www.caltech.edu/about/news/caltech-charts-new-frontiers-in-ai-enabled-discovery",
     "https://www.schmidtsciences.org/ai-at-work-2026/",
     "https://openai.com/news/company-announcements/?display=list",
-    "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"
+    "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+    "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"
   ],
   "posted_dates": [
     "2026-09-24",
@@ -195,6 +196,7 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
   ]
 }
