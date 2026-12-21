@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-21",
+  "stories": [
+    {
+      "headline": "Google Research debuts Model Specializer",
+      "summary": "Google Research introduced Model Specializer, an experimental agent that helps domain experts adapt LLMs through data checks and fine-tuning.",
+      "why_it_matters": "Makes custom model building faster for non-ML experts.",
+      "source_url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "announcement_date": "2026-12-18"
+    }
+  ],
+  "filenames": [
+    "01_cover.png",
+    "02_story.png",
+    "03_sources.png"
+  ],
+  "caption": "AI Briefboard | 2026-12-21\n\nToday's AI updates, verified against the original announcements. Swipe for the brief.\n\nOriginal sources:\n1. https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/\n\n#AINews #ArtificialIntelligence #AITools"
+}
