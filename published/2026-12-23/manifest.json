@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-23",
+  "stories": [
+    {
+      "headline": "Anthropic rolls out Claude Opus 5.6",
+      "summary": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6, with stronger coding, analysis, design, and tighter safeguards.",
+      "why_it_matters": "A major model refresh with immediate product impact.",
+      "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "announcement_date": "2026-12-21"
+    }
+  ],
+  "filenames": [
+    "01_cover.png",
+    "02_story.png",
+    "03_sources.png"
+  ],
+  "caption": "AI Briefboard | 2026-12-23\n\nToday's AI updates, verified against the original announcements. Swipe for the brief.\n\nOriginal sources:\n1. https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\n\n#AINews #ArtificialIntelligence #AITools"
+}
