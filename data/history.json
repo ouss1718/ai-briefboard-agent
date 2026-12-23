@@ -127,7 +127,8 @@
     "https://openai.com/news/company-announcements/?display=list",
     "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
     "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
-    "https://press.aboutamazon.com/2026/12/amazon-launches-discovery-labs-to-find-new-materials-faster"
+    "https://press.aboutamazon.com/2026/12/amazon-launches-discovery-labs-to-find-new-materials-faster",
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
   ],
   "posted_dates": [
     "2026-09-24",
@@ -199,6 +200,7 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ]
 }
