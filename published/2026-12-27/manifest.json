@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-27",
+  "stories": [
+    {
+      "headline": "Google updates Gemini Helium for cyber",
+      "summary": "Google added a cyber-focused Helium variant for approved Fairwind Program accounts, expanding access to the model for security work.",
+      "why_it_matters": "Adds a specialized frontier model for defensive security teams.",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?linkId=64689301",
+      "announcement_date": "2026-12-23"
+    }
+  ],
+  "filenames": [
+    "01_cover.png",
+    "02_story.png",
+    "03_sources.png"
+  ],
+  "caption": "AI Briefboard | 2026-12-27\n\nToday's AI updates, verified against the original announcements. Swipe for the brief.\n\nOriginal sources:\n1. https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?linkId=64689301\n\n#AINews #ArtificialIntelligence #AITools"
+}
